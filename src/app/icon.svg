@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0ea5e9" />
+      <stop offset="1" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#f97316" stop-opacity="0.7" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="#020617" />
+  <rect x="16" y="16" width="224" height="224" rx="48" fill="url(#bg)" />
+  <circle cx="128" cy="128" r="84" fill="none" stroke="rgba(15,23,42,0.35)" stroke-width="12" />
+  <circle cx="128" cy="128" r="64" fill="none" stroke="url(#glow)" stroke-width="14" stroke-linecap="round" stroke-dasharray="40 24" transform="rotate(-12 128 128)" />
+  <path fill="#0f172a" d="M84 176V80h36c24.4 0 40 15.6 40 36.9 0 15.6-9 27.7-24.1 32.4L172 176h-26.6l-31.5-24.3H108V176H84Zm24-42.5h11.1c10.6 0 16.9-6 16.9-16.1 0-9.9-6.3-15.9-16.9-15.9H108v32Z" />
+  <path fill="#e2e8f0" d="M84 172V76h36c24.4 0 40 16.6 40 37.9 0 15.6-9 28.3-24.1 33l36.1 25.1h-30.5l-29.5-22.3H108V172H84Zm24-42.5h11.1c10.6 0 16.9-6.4 16.9-16.5 0-10.3-6.3-16.5-16.9-16.5H108v33Z" />
+</svg>
